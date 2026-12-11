@@ -1,5 +1,9 @@
 # <img src="aula_f87/data/io.github.aula_f87.Control.svg" width="40" align="top" alt=""> AULA F87 Control
 
+[![Quality Gate](https://sonarcloud.io/api/project_badges/measure?project=Radiance-Philippines_aula-f87-control&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=Radiance-Philippines_aula-f87-control)
+[![Security Rating](https://sonarcloud.io/api/project_badges/measure?project=Radiance-Philippines_aula-f87-control&metric=security_rating)](https://sonarcloud.io/summary/new_code?id=Radiance-Philippines_aula-f87-control)
+[![Scanned by Aikido](https://img.shields.io/badge/security-scanned%20by%20Aikido-6551F5)](https://www.aikido.dev)
+
 [![CI](https://github.com/RadianceADM/aula-f87-control/actions/workflows/ci.yml/badge.svg)](https://github.com/RadianceADM/aula-f87-control/actions/workflows/ci.yml)
 [![Latest release](https://img.shields.io/github/v/release/RadianceADM/aula-f87-control)](https://github.com/RadianceADM/aula-f87-control/releases/latest)
 [![PyPI](https://img.shields.io/pypi/v/aula-f87-control)](https://pypi.org/project/aula-f87-control/)
